@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova Dental Studio | Modern Dentistry in South Congress, Austin, TX</title>
+  <meta name="description" content="Modern, pain-free dentistry in South Congress, Austin. Digital 3D imaging, Invisalign, cosmetic care, and same-day emergency visits. Book online in under 60 seconds." />
+
+  <!-- Google Fonts: Plus Jakarta Sans (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: '#0F172A',
+            clinical: '#0284C7',
+            clinicalDark: '#0369A1',
+            skytint: '#E0F2FE',
+            softslate: '#F8FAFC',
+            emeraldstatus: '#10B981',
+          },
+          boxShadow: {
+            soft: '0 10px 30px -10px rgba(15, 23, 42, 0.08)',
+            card: '0 4px 20px -2px rgba(15, 23, 42, 0.05)',
+            float: '0 18px 40px -12px rgba(15, 23, 42, 0.16)',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="bg-white text-slate-700 font-sans antialiased selection:bg-skytint selection:text-navy overflow-x-hidden">
+
+  <!-- ========================================================= -->
+  <!-- 1. STICKY NAVBAR                                          -->
+  <!-- ========================================================= -->
+  <header id="navbar" class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-100 transition-shadow duration-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-2.5 group focus:outline-none">
+          <span class="w-10 h-10 rounded-xl bg-navy text-white flex items-center justify-center shadow-sm group-hover:bg-clinical transition-colors duration-200">
+            <!-- Minimal Tooth Inline SVG -->
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7.5 3.5C5.2 3.5 3.5 5.4 3.5 8c0 2.5 1.1 4.4 1.8 6.8.6 2 1.2 5.7 2.8 5.7 1.2 0 1.7-2.6 2.3-4.3.3-.9 1-.9 1.6-.9s1.3 0 1.6.9c.6 1.7 1.1 4.3 2.3 4.3 1.6 0 2.2-3.7 2.8-5.7.7-2.4 1.8-4.3 1.8-6.8 0-2.6-1.7-4.5-4-4.5-1.6 0-2.7.7-3.6 1.2-.6.3-1.2.3-1.8 0-.9-.5-2-1.2-3.6-1.2z" />
+            </svg>
+          </span>
+          <div class="leading-tight">
+            <span class="block font-display font-bold text-base sm:text-lg text-navy tracking-tight">Nova Dental Studio</span>
+            <span class="hidden sm:block text-[11px] font-medium text-slate-400 tracking-wide uppercase">South Congress • Austin</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600" aria-label="Main Navigation">
+          <a href="#services" class="hover:text-clinical transition-colors">Services</a>
+          <a href="#about" class="hover:text-clinical transition-colors">About</a>
+          <a href="#insurance" class="hover:text-clinical transition-colors">Insurance</a>
+          <a href="#reviews" class="hover:text-clinical transition-colors">Reviews</a>
+          <a href="#location" class="hover:text-clinical transition-colors">Location</a>
+        </nav>
+
+        <!-- Desktop Right Actions -->
+        <div class="hidden md:flex items-center gap-4">
+          <a href="tel:+15125550194" class="inline-flex items-center gap-2 text-sm font-semibold text-navy hover:text-clinical transition-colors px-2 py-2 rounded-lg">
+            <svg class="w-4 h-4 text-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span>(512) 555-0194</span>
+          </a>
+          <button
+            type="button"
+            data-open-booking="General Consultation"
+            class="inline-flex items-center justify-center rounded-xl bg-navy px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-clinical focus:outline-none focus:ring-2 focus:ring-clinical focus:ring-offset-2 transition-all duration-200 cursor-pointer"
+          >
+            Book Online
+          </button>
+        </div>
+
+        <!-- Mobile Right Controls -->
+        <div class="flex md:hidden items-center gap-2">
+          <button
+            type="button"
+            data-open-booking="General Consultation"
+            class="inline-flex items-center justify-center rounded-xl bg-navy px-3.5 py-2 text-xs font-semibold text-white shadow-sm active:scale-95 transition"
+          >
+            Book Online
+          </button>
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            class="p-2.5 rounded-xl border border-slate-200 text-navy hover:bg-softslate focus:outline-none focus:ring-2 focus:ring-clinical"
+          >
+            <svg id="hamburger-icon" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Over Drawer -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 hidden md:hidden" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <!-- Backdrop -->
+    <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-navy/50 backdrop-blur-xs transition-opacity"></div>
+    <!-- Drawer Panel -->
+    <div class="fixed inset-y-0 right-0 w-full max-w-xs bg-white shadow-2xl flex flex-col justify-between p-6">
+      <div>
+        <div class="flex items-center justify-between pb-5 border-b border-slate-100">
+          <span class="font-display font-bold text-lg text-navy">Nova Dental Studio</span>
+          <button id="mobile-menu-close" type="button" aria-label="Close menu" class="p-2 rounded-xl text-slate-500 hover:bg-softslate hover:text-navy">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="mt-6 flex flex-col gap-1">
+          <a href="#services" class="mobile-nav-link px-3 py-3 rounded-xl text-base font-medium text-navy hover:bg-softslate hover:text-clinical transition">Services</a>
+          <a href="#about" class="mobile-nav-link px-3 py-3 rounded-xl text-base font-medium text-navy hover:bg-softslate hover:text-clinical transition">About & Hours</a>
+          <a href="#insurance" class="mobile-nav-link px-3 py-3 rounded-xl text-base font-medium text-navy hover:bg-softslate hover:text-clinical transition">Insurance & Specials</a>
+          <a href="#reviews" class="mobile-nav-link px-3 py-3 rounded-xl text-base font-medium text-navy hover:bg-softslate hover:text-clinical transition">Patient Reviews</a>
+          <a href="#location" class="mobile-nav-link px-3 py-3 rounded-xl text-base font-medium text-navy hover:bg-softslate hover:text-clinical transition">Location & Parking</a>
+        </nav>
+      </div>
+
+      <div class="pt-6 border-t border-slate-100 space-y-3">
+        <a href="tel:+15125550194" class="w-full inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-softslate px-4 py-3 text-sm font-semibold text-navy hover:bg-slate-100 transition">
+          <svg class="w-4 h-4 text-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          Call (512) 555-0194
+        </a>
+        <a href="sms:+15125550194" class="w-full inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-softslate transition">
+          <svg class="w-4 h-4 text-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+          </svg>
+          Text Our Front Desk
+        </a>
+        <button type="button" data-open-booking="General Consultation" class="w-full rounded-xl bg-clinical px-4 py-3 text-sm font-semibold text-white shadow-sm hover:bg-clinicalDark transition">
+          Book Appointment Online
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- ========================================================= -->
+    <!-- 2. HERO SECTION                                           -->
+    <!-- ========================================================= -->
+    <section class="relative bg-gradient-to-b from-softslate via-white to-white pt-10 pb-16 sm:pt-16 sm:pb-24 overflow-hidden">
+      <!-- Subtle Decorative Ambient Glow -->
+      <div class="pointer-events-none absolute -top-24 right-0 w-96 h-96 rounded-full bg-skytint/60 blur-3xl opacity-70" aria-hidden="true"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Hero Left Column -->
+          <div class="lg:col-span-6 space-y-6">
+            <!-- Accepting New Patients Pill -->
+            <div class="inline-flex items-center gap-2.5 rounded-full bg-white border border-slate-200/80 px-4 py-1.5 shadow-xs">
+              <span class="relative flex h-2.5 w-2.5">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emeraldstatus opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emeraldstatus"></span>
+              </span>
+              <span class="text-xs sm:text-sm font-medium text-navy">Accepting New Patients • South Congress, Austin</span>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.25rem] text-navy tracking-tight leading-[1.12]">
+              Modern, <span class="text-clinical">pain-free</span> dentistry in the heart of Austin
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+              Gentle, transparent dental care with digital 3D imaging, same-day emergency visits, and zero judgment. Request your appointment online in under 60 seconds.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+              <button
+                type="button"
+                data-open-booking="General Consultation"
+                class="inline-flex items-center justify-center gap-2 rounded-2xl bg-clinical px-7 py-4 text-base font-semibold text-white shadow-soft hover:bg-clinicalDark hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 cursor-pointer"
+              >
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                <span>Book Appointment</span>
+              </button>
+
+              <a
+                href="tel:+15125550194"
+                class="inline-flex items-center justify-center gap-2 rounded-2xl bg-white border border-slate-200 px-6 py-4 text-base font-semibold text-navy shadow-xs hover:border-clinical/40 hover:bg-softslate transition-all duration-200"
+              >
+                <svg class="w-5 h-5 text-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                <span>Call (512) 555-0194</span>
+              </a>
+            </div>
+
+            <!-- 3 Trust Stats -->
+            <div class="grid grid-cols-3 gap-4 sm:gap-6 pt-6 border-t border-slate-200/70">
+              <div>
+                <p class="font-display font-extrabold text-xl sm:text-2xl text-navy flex items-center gap-1">
+                  4.9 <span class="text-amber-400 text-lg sm:text-xl" aria-hidden="true">&#9733;</span>
+                </p>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">320+ Google Reviews</p>
+              </div>
+              <div>
+                <p class="font-display font-extrabold text-xl sm:text-2xl text-navy">Same-Day</p>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Emergency Visits</p>
+              </div>
+              <div>
+                <p class="font-display font-extrabold text-xl sm:text-2xl text-navy">100%</p>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Transparent Pricing</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Right Visual Column -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-3xl overflow-hidden shadow-float border border-slate-200/70 bg-gradient-to-br from-skytint via-slate-100 to-sky-100 aspect-[4/3] sm:aspect-[16/12]">
+              <!-- Graceful Fallback Content Behind Image -->
+              <div class="absolute inset-0 flex flex-col items-center justify-center p-8 text-center">
+                <div class="w-16 h-16 rounded-2xl bg-white/80 text-clinical flex items-center justify-center shadow-sm mb-3">
+                  <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7.5 3.5C5.2 3.5 3.5 5.4 3.5 8c0 2.5 1.1 4.4 1.8 6.8.6 2 1.2 5.7 2.8 5.7 1.2 0 1.7-2.6 2.3-4.3.3-.9 1-.9 1.6-.9s1.3 0 1.6.9c.6 1.7 1.1 4.3 2.3 4.3 1.6 0 2.2-3.7 2.8-5.7.7-2.4 1.8-4.3 1.8-6.8 0-2.6-1.7-4.5-4-4.5-1.6 0-2.7.7-3.6 1.2-.6.3-1.2.3-1.8 0-.9-.5-2-1.2-3.6-1.2z" />
+                  </svg>
+                </div>
+                <p class="font-display font-bold text-navy text-lg">Nova Dental Studio • South Congress</p>
+                <p class="text-sm text-slate-500">Modern Clinical Suites & 3D Digital Diagnostics</p>
+              </div>
+
+              <!-- Reliable Unsplash Dental Clinic Photo -->
+              <img
+                src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1100&q=85"
+                alt="Bright modern dental consultation suite at Nova Dental Studio in Austin"
+                class="relative z-10 w-full h-full object-cover"
+                loading="eager"
+                onerror="this.style.display='none'"
+              />
+
+              <!-- Subtle Bottom Scrim for Contrast -->
+              <div class="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-navy/35 to-transparent z-10" aria-hidden="true"></div>
+
+              <!-- Neat Floating Card (Contained Safely Inside Frame — Zero Mobile Overflow) -->
+              <button
+                type="button"
+                data-open-booking="Preventive Exams & Cleanings"
+                class="absolute bottom-3 left-3 right-3 sm:bottom-5 sm:left-5 sm:right-auto z-20 bg-white/95 backdrop-blur-md rounded-2xl p-3.5 sm:p-4 shadow-float border border-white/80 flex items-center gap-3.5 text-left hover:scale-[1.01] transition-transform cursor-pointer max-w-sm"
+              >
+                <span class="w-11 h-11 rounded-xl bg-emerald-50 text-emeraldstatus flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                </span>
+                <div class="min-w-0">
+                  <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Next Available Visit</p>
+                  <p class="font-display font-bold text-sm sm:text-base text-navy truncate">Tomorrow, 10:00 AM</p>
+                  <p class="text-xs text-clinical font-medium">Tap to reserve online &rarr;</p>
+                </div>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 3. ACCEPTED INSURANCE & NEW PATIENT SPECIAL BAR           -->
+    <!-- ========================================================= -->
+    <section id="insurance" class="bg-softslate border-y border-slate-200/70 py-10 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-widest text-slate-500">
+            Most Major PPO Insurance Plans Accepted
+          </p>
+
+          <!-- Crisp Typographic PPO Badges -->
+          <div class="mt-5 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3.5">
+            <span class="px-4 py-2 rounded-xl bg-white border border-slate-200/90 font-display font-bold text-sm sm:text-base text-navy shadow-2xs tracking-tight">Delta Dental</span>
+            <span class="px-4 py-2 rounded-xl bg-white border border-slate-200/90 font-display font-bold text-sm sm:text-base text-navy shadow-2xs tracking-tight">Cigna</span>
+            <span class="px-4 py-2 rounded-xl bg-white border border-slate-200/90 font-display font-bold text-sm sm:text-base text-navy shadow-2xs tracking-tight">Aetna</span>
+            <span class="px-4 py-2 rounded-xl bg-white border border-slate-200/90 font-display font-bold text-sm sm:text-base text-navy shadow-2xs tracking-tight">MetLife</span>
+            <span class="px-4 py-2 rounded-xl bg-white border border-slate-200/90 font-display font-bold text-sm sm:text-base text-navy shadow-2xs tracking-tight">BlueCross BlueShield</span>
+            <span class="px-4 py-2 rounded-xl bg-white border border-slate-200/90 font-display font-bold text-sm sm:text-base text-navy shadow-2xs tracking-tight">Guardian</span>
+          </div>
+        </div>
+
+        <!-- New Patient Special Callout Banner -->
+        <div class="mt-7 max-w-3xl mx-auto rounded-2xl bg-skytint/70 border border-sky-200/80 px-5 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+          <div class="flex items-center gap-3">
+            <span class="hidden sm:inline-flex w-8 h-8 rounded-lg bg-white text-clinical items-center justify-center shrink-0 shadow-2xs">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+              </svg>
+            </span>
+            <p class="text-sm font-medium text-navy">
+              No insurance? Ask about our <strong class="font-bold text-clinicalDark">$199 New Patient Exam, Digital X-Rays &amp; Cleaning.</strong>
+            </p>
+          </div>
+          <button
+            type="button"
+            data-open-booking="$199 New Patient Special (Exam, X-Rays & Cleaning)"
+            class="shrink-0 text-xs sm:text-sm font-semibold text-clinicalDark hover:text-navy underline underline-offset-4 cursor-pointer"
+          >
+            Claim Special &rarr;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 4. SERVICES SECTION (6 RESPONSIVE CARDS)                  -->
+    <!-- ========================================================= -->
+    <section id="services" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="max-w-2xl mx-auto text-center">
+          <span class="inline-block rounded-full bg-skytint px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-clinicalDark">
+            Comprehensive Dental Care
+          </span>
+          <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl text-navy tracking-tight">
+            Thoughtful dentistry tailored to your smile
+          </h2>
+          <p class="mt-3 text-base text-slate-600">
+            From routine cleanings to full cosmetic restorations, every visit starts with clear digital visuals and honest, upfront pricing.
+          </p>
+        </div>
+
+        <!-- 6 Service Cards Grid -->
+        <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Card 1: Preventive Exams & Cleanings -->
+          <article class="group rounded-3xl bg-white border border-slate-200/80 p-7 shadow-card hover:shadow-soft hover:border-clinical/40 transition-all duration-200 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-skytint text-clinical flex items-center justify-center mb-5 group-hover:bg-clinical group-hover:text-white transition-colors duration-200">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="M9 12l2 2 4-4" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy">Preventive Exams &amp; Cleanings</h3>
+              <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+                Gentle ultrasonic cleanings, oral cancer screenings, and digital photos that keep your teeth healthy and catch small issues early.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-open-booking="Preventive Exams & Cleanings"
+              class="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-clinical hover:text-navy transition-colors cursor-pointer self-start py-1"
+            >
+              <span>Request Consultation</span>
+              <span class="group-hover:translate-x-1 transition-transform" aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <!-- Card 2: Invisalign Clear Aligners -->
+          <article class="group rounded-3xl bg-white border border-slate-200/80 p-7 shadow-card hover:shadow-soft hover:border-clinical/40 transition-all duration-200 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-skytint text-clinical flex items-center justify-center mb-5 group-hover:bg-clinical group-hover:text-white transition-colors duration-200">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="8" width="18" height="8" rx="4" />
+                  <line x1="8" y1="8" x2="8" y2="16" />
+                  <line x1="12" y1="8" x2="12" y2="16" />
+                  <line x1="16" y1="8" x2="16" y2="16" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy">Invisalign&reg; Clear Aligners</h3>
+              <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+                Straighten your smile discreetly with custom 3D-scanned clear trays, fewer office check-ins, and flexible monthly payment options.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-open-booking="Invisalign® Clear Aligners"
+              class="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-clinical hover:text-navy transition-colors cursor-pointer self-start py-1"
+            >
+              <span>Request Consultation</span>
+              <span class="group-hover:translate-x-1 transition-transform" aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <!-- Card 3: Professional Teeth Whitening -->
+          <article class="group rounded-3xl bg-white border border-slate-200/80 p-7 shadow-card hover:shadow-soft hover:border-clinical/40 transition-all duration-200 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-skytint text-clinical flex items-center justify-center mb-5 group-hover:bg-clinical group-hover:text-white transition-colors duration-200">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" />
+                  <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy">Professional Teeth Whitening</h3>
+              <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+                Brighten your smile up to 6 shades in a single relaxing visit using enamel-safe, low-sensitivity clinical whitening gels.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-open-booking="Professional Teeth Whitening"
+              class="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-clinical hover:text-navy transition-colors cursor-pointer self-start py-1"
+            >
+              <span>Request Consultation</span>
+              <span class="group-hover:translate-x-1 transition-transform" aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <!-- Card 4: Porcelain Veneers & Cosmetic Care -->
+          <article class="group rounded-3xl bg-white border border-slate-200/80 p-7 shadow-card hover:shadow-soft hover:border-clinical/40 transition-all duration-200 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-skytint text-clinical flex items-center justify-center mb-5 group-hover:bg-clinical group-hover:text-white transition-colors duration-200">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                  <line x1="9" y1="9" x2="9.01" y2="9" />
+                  <line x1="15" y1="9" x2="15.01" y2="9" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy">Porcelain Veneers &amp; Cosmetic Care</h3>
+              <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+                Ultra-thin, natural-looking veneers and aesthetic bonding digitally previewed beforehand so your smile fits your facial harmony.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-open-booking="Porcelain Veneers & Cosmetic Care"
+              class="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-clinical hover:text-navy transition-colors cursor-pointer self-start py-1"
+            >
+              <span>Request Consultation</span>
+              <span class="group-hover:translate-x-1 transition-transform" aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <!-- Card 5: Dental Implants & Crowns -->
+          <article class="group rounded-3xl bg-white border border-slate-200/80 p-7 shadow-card hover:shadow-soft hover:border-clinical/40 transition-all duration-200 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-skytint text-clinical flex items-center justify-center mb-5 group-hover:bg-clinical group-hover:text-white transition-colors duration-200">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 4h12l-1 5H7L6 4z" />
+                  <path d="M9 9v10l3 2 3-2V9" />
+                  <line x1="9" y1="13" x2="15" y2="13" />
+                  <line x1="9" y1="16" x2="15" y2="16" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy">Dental Implants &amp; Crowns</h3>
+              <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+                Durable titanium implants and custom shade-matched ceramic crowns engineered with 3D precision to look and feel like natural teeth.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-open-booking="Dental Implants & Crowns"
+              class="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-clinical hover:text-navy transition-colors cursor-pointer self-start py-1"
+            >
+              <span>Request Consultation</span>
+              <span class="group-hover:translate-x-1 transition-transform" aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <!-- Card 6: Same-Day Emergency Dentistry -->
+          <article class="group rounded-3xl bg-white border border-slate-200/80 p-7 shadow-card hover:shadow-soft hover:border-clinical/40 transition-all duration-200 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-skytint text-clinical flex items-center justify-center mb-5 group-hover:bg-clinical group-hover:text-white transition-colors duration-200">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <line x1="12" y1="8" x2="12" y2="16" />
+                  <line x1="8" y1="12" x2="16" y2="12" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-xl text-navy">Same-Day Emergency Dentistry</h3>
+              <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+                Severe toothache, chipped tooth, or lost crown? We reserve daily emergency slots in Austin to get you out of pain fast.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-open-booking="Same-Day Emergency Dentistry"
+              class="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-clinical hover:text-navy transition-colors cursor-pointer self-start py-1"
+            >
+              <span>Request Consultation</span>
+              <span class="group-hover:translate-x-1 transition-transform" aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 5. MODERN PRACTICE & LIVE HOURS SECTION                   -->
+    <!-- ========================================================= -->
+    <section id="about" class="py-16 sm:py-24 bg-softslate border-y border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Header -->
+        <div class="max-w-2xl mx-auto text-center">
+          <span class="inline-block rounded-full bg-skytint px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-clinicalDark">
+            The Nova Experience
+          </span>
+          <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl text-navy tracking-tight">
+            A calm, modern studio designed around your comfort
+          </h2>
+          <p class="mt-3 text-base text-slate-600">
+            No rushed appointments or clinical coldness—just thoughtful technology, clear communication, and a studio built to put anxious patients at ease.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Left Column: Clean 3-Photo Studio Grid -->
+          <div class="lg:col-span-7 space-y-4">
+            <!-- Large Top Photo -->
+            <div class="relative rounded-3xl overflow-hidden shadow-card border border-slate-200/70 bg-gradient-to-br from-slate-200 via-skytint to-sky-100 aspect-[16/10]">
+              <img
+                src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=1000&q=85"
+                alt="Private modern dental treatment suite at Nova Dental Studio"
+                class="w-full h-full object-cover"
+                loading="lazy"
+                onerror="this.style.display='none'"
+              />
+              <div class="absolute bottom-3.5 left-3.5 rounded-full bg-navy/85 backdrop-blur-sm px-4 py-1.5 text-xs font-semibold text-white">
+                Private Modern Suites
+              </div>
+            </div>
+
+            <!-- Two Lower Photos -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="relative rounded-3xl overflow-hidden shadow-card border border-slate-200/70 bg-gradient-to-br from-skytint to-slate-200 aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=700&q=85"
+                  alt="Dentist reviewing 3D digital dental diagnostics on screen"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                  onerror="this.style.display='none'"
+                />
+                <div class="absolute bottom-3 left-3 rounded-full bg-navy/85 backdrop-blur-sm px-3.5 py-1.5 text-xs font-semibold text-white">
+                  3D Digital Diagnostics
+                </div>
+              </div>
+
+              <div class="relative rounded-3xl overflow-hidden shadow-card border border-slate-200/70 bg-gradient-to-br from-sky-100 to-slate-200 aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=700&q=85"
+                  alt="Relaxed patient receiving gentle comfort-first dental care"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                  onerror="this.style.display='none'"
+                />
+                <div class="absolute bottom-3 left-3 rounded-full bg-navy/85 backdrop-blur-sm px-3.5 py-1.5 text-xs font-semibold text-white">
+                  Comfort-First Care
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: 3 Differentiators + Live Austin Office Hours Card -->
+          <div class="lg:col-span-5 space-y-4">
+
+            <!-- Differentiator 1 -->
+            <div class="rounded-2xl bg-white border border-slate-200/80 p-5 shadow-2xs flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-skytint text-clinical flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-base text-navy">Low-Radiation Digital X-Rays</h3>
+                <p class="text-sm text-slate-600 mt-1">Ultra-low dose imaging and 3D scans you can view chairside so you always understand your options.</p>
+              </div>
+            </div>
+
+            <!-- Differentiator 2 -->
+            <div class="rounded-2xl bg-white border border-slate-200/80 p-5 shadow-2xs flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-skytint text-clinical flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-base text-navy">Anxiety-Free Comfort Options</h3>
+                <p class="text-sm text-slate-600 mt-1">Noise-canceling headphones, ceiling TVs, warm blankets, and gentle numbing techniques included.</p>
+              </div>
+            </div>
+
+            <!-- Differentiator 3 -->
+            <div class="rounded-2xl bg-white border border-slate-200/80 p-5 shadow-2xs flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-skytint text-clinical flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="9" y1="15" x2="15" y2="15" />
+                  <line x1="9" y1="11" x2="13" y2="11" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-base text-navy">Upfront Insurance Verification</h3>
+                <p class="text-sm text-slate-600 mt-1">We verify your PPO benefits before your visit and provide clear written estimates—never surprise bills.</p>
+              </div>
+            </div>
+
+            <!-- Dark Navy Live Austin Office Hours Card -->
+            <div class="rounded-3xl bg-navy text-white p-6 shadow-soft">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-800">
+                <div class="flex items-center gap-2.5">
+                  <svg class="w-5 h-5 text-sky-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                  <h3 class="font-display font-bold text-lg">Office Hours</h3>
+                </div>
+                <!-- Dynamic Live Status Badge (Populated by JS) -->
+                <span id="live-status-badge" class="inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-semibold bg-slate-800 text-slate-200">
+                  <span id="live-status-dot" class="w-2 h-2 rounded-full bg-emeraldstatus"></span>
+                  <span id="live-status-text">Checking Austin hours...</span>
+                </span>
+              </div>
+
+              <!-- Hours Rows -->
+              <ul class="mt-4 space-y-2.5 text-sm">
+                <li id="row-weekdays" class="flex items-center justify-between px-3 py-2 rounded-xl transition-colors">
+                  <span class="flex items-center gap-2 font-medium text-slate-200">
+                    <span>Mon – Fri</span>
+                    <span class="today-pill hidden rounded-md bg-clinical px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">TODAY</span>
+                  </span>
+                  <span class="font-semibold text-white">8:00 AM – 6:00 PM</span>
+                </li>
+                <li id="row-saturday" class="flex items-center justify-between px-3 py-2 rounded-xl transition-colors">
+                  <span class="flex items-center gap-2 font-medium text-slate-200">
+                    <span>Saturday</span>
+                    <span class="today-pill hidden rounded-md bg-clinical px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">TODAY</span>
+                  </span>
+                  <span class="font-semibold text-white">9:00 AM – 2:00 PM</span>
+                </li>
+                <li id="row-sunday" class="flex items-center justify-between px-3 py-2 rounded-xl transition-colors">
+                  <span class="flex items-center gap-2 font-medium text-slate-200">
+                    <span>Sunday</span>
+                    <span class="today-pill hidden rounded-md bg-clinical px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">TODAY</span>
+                  </span>
+                  <span class="font-medium text-slate-400">Closed</span>
+                </li>
+              </ul>
+
+              <p id="austin-live-clock" class="mt-4 pt-3 border-t border-slate-800 text-xs text-slate-400">
+                Local time in Austin, TX: --:--
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 6. PATIENT REVIEWS SECTION                                -->
+    <!-- ========================================================= -->
+    <section id="reviews" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-2xl mx-auto text-center">
+          <div class="inline-flex items-center gap-2 rounded-full bg-amber-50 border border-amber-200/70 px-3.5 py-1 text-xs font-bold text-amber-700">
+            <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span>4.9 / 5 Average on Google (320+ Reviews)</span>
+          </div>
+          <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl text-navy tracking-tight">
+            Trusted by Austin neighbors
+          </h2>
+          <p class="mt-3 text-base text-slate-600">
+            Real feedback from patients across South Congress, Zilker, and Downtown Austin.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- Review 1 -->
+          <article class="rounded-3xl bg-softslate border border-slate-200/70 p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex text-amber-400 text-base tracking-wide" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <span class="text-xs font-semibold text-slate-400">Google Review</span>
+              </div>
+              <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                "I used to dread going to the dentist, but Nova completely changed that. Booking online took thirty seconds, they ran my Delta Dental benefits ahead of time, and the cleaning was genuinely painless."
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200/70 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-skytint text-clinicalDark font-display font-bold text-sm flex items-center justify-center">HM</div>
+              <div>
+                <p class="font-display font-bold text-sm text-navy">Hannah M.</p>
+                <p class="text-xs text-slate-500">Preventive Care • South Congress</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Review 2 -->
+          <article class="rounded-3xl bg-softslate border border-slate-200/70 p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex text-amber-400 text-base tracking-wide" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <span class="text-xs font-semibold text-slate-400">Google Review</span>
+              </div>
+              <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                "Chipped a front tooth on a Tuesday morning and they fit me in the exact same afternoon. Transparent pricing before they touched anything, super clean studio, and the repair is completely invisible."
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200/70 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-skytint text-clinicalDark font-display font-bold text-sm flex items-center justify-center">DR</div>
+              <div>
+                <p class="font-display font-bold text-sm text-navy">David R.</p>
+                <p class="text-xs text-slate-500">Same-Day Emergency • Zilker</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Review 3 -->
+          <article class="rounded-3xl bg-softslate border border-slate-200/70 p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex text-amber-400 text-base tracking-wide" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <span class="text-xs font-semibold text-slate-400">Google Review</span>
+              </div>
+              <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                "Best dental experience in Austin. I came in for Invisalign and teeth whitening—zero pushy sales tactics, easy garage parking behind the building, and I walked out knowing my exact out-of-pocket cost."
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200/70 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-skytint text-clinicalDark font-display font-bold text-sm flex items-center justify-center">CT</div>
+              <div>
+                <p class="font-display font-bold text-sm text-navy">Claire T.</p>
+                <p class="text-xs text-slate-500">Invisalign &amp; Whitening • Downtown Austin</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 7. LOCATION & DIRECTIONS SECTION                          -->
+    <!-- ========================================================= -->
+    <section id="location" class="py-16 sm:py-24 bg-softslate border-t border-slate-200/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-2xl mx-auto text-center">
+          <span class="inline-block rounded-full bg-skytint px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-clinicalDark">
+            Visit Our Studio
+          </span>
+          <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl text-navy tracking-tight">
+            Conveniently located on South Congress
+          </h2>
+          <p class="mt-3 text-base text-slate-600">
+            Minutes from Downtown Austin and Zilker, with complimentary garage parking right behind our building.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+
+          <!-- Left Card: Address, Parking, Phone, Copy Button -->
+          <div class="lg:col-span-5 rounded-2xl bg-white border border-slate-200 shadow-sm p-8 flex flex-col justify-between space-y-6">
+            <div class="space-y-5">
+              <!-- Address -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-skytint text-clinical flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-sm uppercase tracking-wider text-slate-400">Address</h3>
+                  <p id="clinic-address-text" class="mt-1 font-semibold text-base text-navy">
+                    1500 S Congress Ave, Suite 210, Austin, TX 78704
+                  </p>
+                </div>
+              </div>
+
+              <!-- Parking -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-skytint text-clinical flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="4" />
+                    <path d="M9 17V7h4a3 3 0 0 1 0 6H9" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-sm uppercase tracking-wider text-slate-400">Parking</h3>
+                  <p class="mt-1 text-sm sm:text-base text-slate-600">
+                    Complimentary patient garage parking behind building
+                  </p>
+                </div>
+              </div>
+
+              <!-- Phone / SMS -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-skytint text-clinical flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-sm uppercase tracking-wider text-slate-400">Call or Text</h3>
+                  <div class="mt-1 flex flex-wrap items-center gap-3">
+                    <a href="tel:+15125550194" class="font-semibold text-base text-clinical hover:text-navy transition-colors">
+                      (512) 555-0194
+                    </a>
+                    <span class="text-slate-300">|</span>
+                    <a href="sms:+15125550194" class="text-sm font-medium text-slate-600 hover:text-clinical transition-colors">
+                      Send SMS &rarr;
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row gap-3">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=1500+S+Congress+Ave,+Austin,+TX+78704"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex-1 inline-flex items-center justify-center gap-2 rounded-xl bg-clinical px-5 py-3 text-sm font-semibold text-white shadow-xs hover:bg-clinicalDark transition"
+              >
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                </svg>
+                <span>Get Directions</span>
+              </a>
+
+              <button
+                id="copy-address-btn"
+                type="button"
+                class="flex-1 inline-flex items-center justify-center gap-2 rounded-xl bg-softslate border border-slate-200 px-5 py-3 text-sm font-semibold text-navy hover:bg-slate-100 transition cursor-pointer"
+              >
+                <svg id="copy-icon" class="w-4 h-4 text-slate-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+                <svg id="copied-icon" class="w-4 h-4 text-emeraldstatus hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                <span id="copy-address-label">Copy Address</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Card: Embedded Google Maps Iframe (Keyless Standard Embed) -->
+          <div class="lg:col-span-7 rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100 min-h-[380px] lg:min-h-full h-full">
+            <iframe
+              title="Nova Dental Studio Location Map"
+              src="https://maps.google.com/maps?q=1500%20S%20Congress%20Ave,%20Austin,%20TX%2078704&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-full min-h-[380px] border-0 block"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 8. PRE-FOOTER DARK NAVY CTA BANNER                        -->
+    <!-- ========================================================= -->
+    <section class="bg-white py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="relative rounded-3xl bg-navy px-6 py-12 sm:px-12 sm:py-16 text-center overflow-hidden shadow-float">
+          <!-- Subtle Accent Glow -->
+          <div class="pointer-events-none absolute -top-20 -right-20 w-72 h-72 rounded-full bg-clinical/25 blur-3xl" aria-hidden="true"></div>
+          <div class="pointer-events-none absolute -bottom-24 -left-20 w-72 h-72 rounded-full bg-sky-500/15 blur-3xl" aria-hidden="true"></div>
+
+          <div class="relative z-10 max-w-2xl mx-auto">
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight">
+              Ready for a stress-free dental visit?
+            </h2>
+            <p class="mt-3 text-base sm:text-lg text-slate-300">
+              Reserve your visit online in under a minute or reach our South Congress front desk directly by phone or text.
+            </p>
+            <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5">
+              <button
+                type="button"
+                data-open-booking="General Consultation"
+                class="inline-flex items-center justify-center gap-2 rounded-2xl bg-clinical px-7 py-4 text-base font-semibold text-white shadow-soft hover:bg-sky-500 transition cursor-pointer"
+              >
+                Book Appointment
+              </button>
+              <a
+                href="tel:+15125550194"
+                class="inline-flex items-center justify-center gap-2 rounded-2xl bg-white/10 border border-white/20 px-7 py-4 text-base font-semibold text-white hover:bg-white/20 transition"
+              >
+                Call or Text (512) 555-0194
+              </a>
+            </div>
+            <p class="mt-4 text-xs text-slate-400">
+              Prefer SMS? <a href="sms:+15125550194" class="text-sky-300 underline underline-offset-4 hover:text-white">Tap here to text us directly</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- 9. FOOTER                                                 -->
+  <!-- ========================================================= -->
+  <footer class="bg-navy text-slate-300 pt-12 pb-28 md:pb-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-800">
+        <!-- Brand -->
+        <a href="#top" class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-xl bg-clinical text-white flex items-center justify-center">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7.5 3.5C5.2 3.5 3.5 5.4 3.5 8c0 2.5 1.1 4.4 1.8 6.8.6 2 1.2 5.7 2.8 5.7 1.2 0 1.7-2.6 2.3-4.3.3-.9 1-.9 1.6-.9s1.3 0 1.6.9c.6 1.7 1.1 4.3 2.3 4.3 1.6 0 2.2-3.7 2.8-5.7.7-2.4 1.8-4.3 1.8-6.8 0-2.6-1.7-4.5-4-4.5-1.6 0-2.7.7-3.6 1.2-.6.3-1.2.3-1.8 0-.9-.5-2-1.2-3.6-1.2z" />
+            </svg>
+          </span>
+          <span class="font-display font-bold text-lg text-white">Nova Dental Studio</span>
+        </a>
+
+        <!-- Quick Nav Links -->
+        <nav class="flex flex-wrap items-center justify-center gap-6 text-sm font-medium text-slate-300" aria-label="Footer Navigation">
+          <a href="#services" class="hover:text-white transition-colors">Services</a>
+          <a href="#about" class="hover:text-white transition-colors">About</a>
+          <a href="#insurance" class="hover:text-white transition-colors">Insurance</a>
+          <a href="#reviews" class="hover:text-white transition-colors">Reviews</a>
+          <a href="#location" class="hover:text-white transition-colors">Location</a>
+        </nav>
+      </div>
+
+      <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left text-xs text-slate-400">
+        <p>&copy; 2026 Nova Dental Studio — Austin, TX. All rights reserved.</p>
+        <p class="text-slate-500">Interactive Demo Designed by <span class="text-slate-300 font-medium">Yamil Alcon | Digital Solutions</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- MOBILE-ONLY STICKY BOTTOM ACTION BAR (Below 768px)        -->
+  <!-- ========================================================= -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 px-4 py-3 shadow-float">
+    <div class="grid grid-cols-2 gap-3 max-w-md mx-auto">
+      <a
+        href="tel:+15125550194"
+        class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm font-semibold text-navy active:scale-95 transition"
+      >
+        <svg class="w-4 h-4 text-clinical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+        <span>Call Now</span>
+      </a>
+      <button
+        type="button"
+        data-open-booking="General Consultation"
+        class="inline-flex items-center justify-center gap-2 rounded-xl bg-clinical px-4 py-3 text-sm font-semibold text-white shadow-sm active:scale-95 transition"
+      >
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+          <line x1="16" y1="2" x2="16" y2="6" />
+          <line x1="8" y1="2" x2="8" y2="6" />
+          <line x1="3" y1="10" x2="21" y2="10" />
+        </svg>
+        <span>Book Online</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- INTERACTIVE APPOINTMENT REQUEST MODAL                     -->
+  <!-- ========================================================= -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+    <div class="flex min-h-full items-end sm:items-center justify-center p-0 sm:p-4">
+      <!-- Backdrop -->
+      <div id="booking-modal-backdrop" class="fixed inset-0 bg-navy/60 backdrop-blur-xs transition-opacity"></div>
+
+      <!-- Modal Container -->
+      <div class="relative z-10 w-full sm:max-w-lg rounded-t-3xl sm:rounded-3xl bg-white shadow-2xl border border-slate-100 overflow-hidden my-0 sm:my-8">
+
+        <!-- Top Header -->
+        <div class="flex items-center justify-between px-6 py-5 border-b border-slate-100 bg-softslate">
+          <div>
+            <h3 id="booking-modal-title" class="font-display font-bold text-xl text-navy">Request an Appointment</h3>
+            <p class="text-xs text-slate-500 mt-0.5">Nova Dental Studio • South Congress, Austin</p>
+          </div>
+          <button
+            id="booking-modal-close"
+            type="button"
+            aria-label="Close booking dialog"
+            class="p-2 rounded-xl text-slate-400 hover:bg-slate-200/70 hover:text-navy transition cursor-pointer"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Form View -->
+        <form id="booking-form" class="p-6 space-y-4" novalidate>
+          <!-- Inline Validation Message Box (No alert()) -->
+          <div id="form-error-box" class="hidden rounded-xl bg-rose-50 border border-rose-200 px-4 py-3 text-xs font-medium text-rose-700"></div>
+
+          <!-- New / Returning Patient Segmented Toggle -->
+          <div>
+            <span class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Patient Status</span>
+            <div class="grid grid-cols-2 gap-2 p-1 rounded-xl bg-softslate border border-slate-200">
+              <button
+                type="button"
+                data-patient-type="New Patient"
+                class="patient-type-btn rounded-lg py-2 text-sm font-semibold bg-white text-navy shadow-2xs transition cursor-pointer"
+              >
+                New Patient
+              </button>
+              <button
+                type="button"
+                data-patient-type="Returning Patient"
+                class="patient-type-btn rounded-lg py-2 text-sm font-medium text-slate-500 hover:text-navy transition cursor-pointer"
+              >
+                Returning Patient
+              </button>
+            </div>
+            <input type="hidden" id="patient-type-input" value="New Patient" />
+          </div>
+
+          <!-- Full Name -->
+          <div>
+            <label for="booking-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Full Name *</label>
+            <input
+              id="booking-name"
+              type="text"
+              required
+              placeholder="e.g., Jordan Carter"
+              class="w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-navy placeholder:text-slate-400 focus:border-clinical focus:outline-none focus:ring-2 focus:ring-skytint"
+            />
+          </div>
+
+          <!-- Phone & Email Row -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label for="booking-phone" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Phone Number *</label>
+              <input
+                id="booking-phone"
+                type="tel"
+                required
+                placeholder="(512) 555-0148"
+                class="w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-navy placeholder:text-slate-400 focus:border-clinical focus:outline-none focus:ring-2 focus:ring-skytint"
+              />
+            </div>
+            <div>
+              <label for="booking-email" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Email Address *</label>
+              <input
+                id="booking-email"
+                type="email"
+                required
+                placeholder="jordan@example.com"
+                class="w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-navy placeholder:text-slate-400 focus:border-clinical focus:outline-none focus:ring-2 focus:ring-skytint"
+              />
+            </div>
+          </div>
+
+          <!-- Service Dropdown -->
+          <div>
+            <label for="booking-service" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Service Needed</label>
+            <select
+              id="booking-service"
+              class="w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-navy focus:border-clinical focus:outline-none focus:ring-2 focus:ring-skytint"
+            >
+              <option value="General Consultation">General Consultation</option>
+              <option value="Preventive Exams & Cleanings">Preventive Exams &amp; Cleanings</option>
+              <option value="$199 New Patient Special (Exam, X-Rays & Cleaning)">$199 New Patient Special (Exam, X-Rays &amp; Cleaning)</option>
+              <option value="Invisalign® Clear Aligners">Invisalign&reg; Clear Aligners</option>
+              <option value="Professional Teeth Whitening">Professional Teeth Whitening</option>
+              <option value="Porcelain Veneers & Cosmetic Care">Porcelain Veneers &amp; Cosmetic Care</option>
+              <option value="Dental Implants & Crowns">Dental Implants &amp; Crowns</option>
+              <option value="Same-Day Emergency Dentistry">Same-Day Emergency Dentistry</option>
+            </select>
+          </div>
+
+          <!-- Preferred Time -->
+          <div>
+            <span class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Preferred Time</span>
+            <div class="grid grid-cols-3 gap-2">
+              <button
+                type="button"
+                data-pref-time="Morning"
+                class="pref-time-btn rounded-xl border border-clinical bg-skytint/60 py-2.5 px-2 text-xs sm:text-sm font-semibold text-clinicalDark transition cursor-pointer"
+              >
+                Morning
+              </button>
+              <button
+                type="button"
+                data-pref-time="Afternoon"
+                class="pref-time-btn rounded-xl border border-slate-200 bg-white py-2.5 px-2 text-xs sm:text-sm font-medium text-slate-600 hover:border-slate-300 transition cursor-pointer"
+              >
+                Afternoon
+              </button>
+              <button
+                type="button"
+                data-pref-time="Emergency ASAP"
+                class="pref-time-btn rounded-xl border border-slate-200 bg-white py-2.5 px-2 text-xs sm:text-sm font-medium text-slate-600 hover:border-slate-300 transition cursor-pointer"
+              >
+                Emergency ASAP
+              </button>
+            </div>
+            <input type="hidden" id="pref-time-input" value="Morning" />
+          </div>
+
+          <!-- Insurance Provider (Optional) -->
+          <div>
+            <label for="booking-insurance" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">
+              Insurance Provider <span class="font-normal normal-case text-slate-400">(Optional)</span>
+            </label>
+            <input
+              id="booking-insurance"
+              type="text"
+              placeholder="e.g., Delta Dental, Cigna, or Self-Pay"
+              class="w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-navy placeholder:text-slate-400 focus:border-clinical focus:outline-none focus:ring-2 focus:ring-skytint"
+            />
+          </div>
+
+          <!-- Submit Button -->
+          <div class="pt-2">
+            <button
+              type="submit"
+              class="w-full rounded-2xl bg-clinical px-6 py-3.5 text-base font-semibold text-white shadow-soft hover:bg-clinicalDark transition cursor-pointer"
+            >
+              Submit Appointment Request
+            </button>
+            <p class="mt-2.5 text-center text-[11px] text-slate-400">
+              No payment required today. Our front desk confirms most requests within 15 minutes during office hours.
+            </p>
+          </div>
+        </form>
+
+        <!-- Confirmation View (Shown After Submit) -->
+        <div id="booking-confirmation" class="hidden p-6 sm:p-7 space-y-5">
+          <div class="text-center">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-emerald-50 text-emeraldstatus flex items-center justify-center mb-3">
+              <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+            </div>
+            <h4 class="font-display font-bold text-2xl text-navy">Request Received!</h4>
+            <p class="text-sm text-slate-600 mt-1">
+              Thank you, <span id="confirm-name" class="font-semibold text-navy"></span>. Here is a summary of your appointment request:
+            </p>
+          </div>
+
+          <!-- Summary Card -->
+          <div class="rounded-2xl bg-softslate border border-slate-200/80 p-4 space-y-2.5 text-sm">
+            <div class="flex justify-between gap-4">
+              <span class="text-slate-500">Patient Type</span>
+              <span id="confirm-type" class="font-semibold text-navy text-right"></span>
+            </div>
+            <div class="flex justify-between gap-4">
+              <span class="text-slate-500">Service</span>
+              <span id="confirm-service" class="font-semibold text-clinicalDark text-right"></span>
+            </div>
+            <div class="flex justify-between gap-4">
+              <span class="text-slate-500">Preferred Time</span>
+              <span id="confirm-time" class="font-semibold text-navy text-right"></span>
+            </div>
+            <div class="flex justify-between gap-4">
+              <span class="text-slate-500">Contact</span>
+              <span id="confirm-contact" class="font-medium text-navy text-right break-all"></span>
+            </div>
+            <div class="flex justify-between gap-4">
+              <span class="text-slate-500">Insurance</span>
+              <span id="confirm-insurance" class="font-medium text-navy text-right"></span>
+            </div>
+          </div>
+
+          <!-- Interactive Demo Integration Note -->
+          <div class="rounded-2xl bg-skytint/60 border border-sky-200 px-4 py-3 text-xs text-slate-700 leading-relaxed">
+            <strong class="text-navy">Interactive Demo Note:</strong> This confirmation simulates the live patient experience. In production, this form connects directly to your practice's scheduling software (Open Dental, Dentrix, NexHealth) or front-desk email &amp; SMS inbox.
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <button
+              id="booking-reset-btn"
+              type="button"
+              class="flex-1 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-navy hover:bg-softslate transition cursor-pointer"
+            >
+              Submit Another Request
+            </button>
+            <button
+              id="booking-done-btn"
+              type="button"
+              class="flex-1 rounded-xl bg-navy px-4 py-3 text-sm font-semibold text-white hover:bg-clinical transition cursor-pointer"
+            >
+              Done
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- JAVASCRIPT: LIVE AUSTIN HOURS, MODAL, DRAWER & CLIPBOARD  -->
+  <!-- ========================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* -------------------------------------------------------
+       * 1. LIVE AUSTIN, TX OFFICE HOURS (America/Chicago)
+       * Mon–Fri: 8:00 AM – 6:00 PM
+       * Saturday: 9:00 AM – 2:00 PM
+       * Sunday: Closed
+       * ------------------------------------------------------- */
+      function updateAustinHours() {
+        try {
+          const now = new Date();
+          const tz = 'America/Chicago';
+
+          // Extract Austin weekday, 24h hour, and minute reliably via Intl
+          const partsFormatter = new Intl.DateTimeFormat('en-US', {
+            timeZone: tz,
+            weekday: 'short',
+            hour: '2-digit',
+            minute: '2-digit',
+            hour12: false,
+          });
+
+          const parts = partsFormatter.formatToParts(now);
+          const partMap = {};
+          parts.forEach(function (p) {
+            partMap[p.type] = p.value;
+          });
+
+          const weekdayStr = partMap.weekday; // Sun, Mon, Tue, Wed, Thu, Fri, Sat
+          let hour = parseInt(partMap.hour, 10);
+          if (hour === 24) hour = 0;
+          const minute = parseInt(partMap.minute, 10);
+          const totalMinutes = hour * 60 + minute;
+
+          // Formatted readable Austin local clock (e.g., "1:05 PM CST")
+          const displayClock = new Intl.DateTimeFormat('en-US', {
+            timeZone: tz,
+            hour: 'numeric',
+            minute: '2-digit',
+            hour12: true,
+            timeZoneName: 'short',
+          }).format(now);
+
+          const clockEl = document.getElementById('austin-live-clock');
+          if (clockEl) {
+            clockEl.textContent = 'Local time in Austin, TX: ' + displayClock + ' (live)';
+          }
+
+          const isWeekday = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'].indexOf(weekdayStr) !== -1;
+          const isSaturday = weekdayStr === 'Sat';
+          const isSunday = weekdayStr === 'Sun';
+
+          let isOpen = false;
+          let statusMessage = '';
+
+          if (isWeekday) {
+            if (totalMinutes >= 8 * 60 && totalMinutes < 18 * 60) {
+              isOpen = true;
+              statusMessage = 'Open Now · Closes at 6:00 PM';
+            } else if (totalMinutes < 8 * 60) {
+              statusMessage = 'Closed Now · Opens today at 8:00 AM';
+            } else {
+              statusMessage = weekdayStr === 'Fri'
+                ? 'Closed Now · Opens Sat at 9:00 AM'
+                : 'Closed Now · Opens tomorrow at 8:00 AM';
+            }
+          } else if (isSaturday) {
+            if (totalMinutes >= 9 * 60 && totalMinutes < 14 * 60) {
+              isOpen = true;
+              statusMessage = 'Open Now · Closes at 2:00 PM';
+            } else if (totalMinutes < 9 * 60) {
+              statusMessage = 'Closed Now · Opens today at 9:00 AM';
+            } else {
+              statusMessage = 'Closed Now · Opens Mon at 8:00 AM';
+            }
+          } else {
+            statusMessage = 'Closed Now · Opens Mon at 8:00 AM';
+          }
+
+          // Update Live Status Badge Styles
+          const badge = document.getElementById('live-status-badge');
+          const dot = document.getElementById('live-status-dot');
+          const text = document.getElementById('live-status-text');
+
+          if (badge && dot && text) {
+            text.textContent = statusMessage;
+            if (isOpen) {
+              badge.className = 'inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30';
+              dot.className = 'w-2 h-2 rounded-full bg-emeraldstatus';
+            } else {
+              badge.className = 'inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-semibold bg-rose-500/15 text-rose-300 border border-rose-500/30';
+              dot.className = 'w-2 h-2 rounded-full bg-rose-400';
+            }
+          }
+
+          // Highlight Current Day Row with "TODAY" Pill
+          const rowMap = [
+            { id: 'row-weekdays', active: isWeekday },
+            { id: 'row-saturday', active: isSaturday },
+            { id: 'row-sunday', active: isSunday },
+          ];
+
+          rowMap.forEach(function (item) {
+            const row = document.getElementById(item.id);
+            if (!row) return;
+            const pill = row.querySelector('.today-pill');
+            if (item.active) {
+              row.classList.add('bg-white/10', 'ring-1', 'ring-sky-400/40');
+              if (pill) pill.classList.remove('hidden');
+            } else {
+              row.classList.remove('bg-white/10', 'ring-1', 'ring-sky-400/40');
+              if (pill) pill.classList.add('hidden');
+            }
+          });
+        } catch (err) {
+          console.error('Could not compute Austin office hours:', err);
+        }
+      }
+
+      updateAustinHours();
+      setInterval(updateAustinHours, 60000);
+
+      /* -------------------------------------------------------
+       * 2. MOBILE NAVIGATION DRAWER
+       * ------------------------------------------------------- */
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      const mobileDrawerBackdrop = document.getElementById('mobile-drawer-backdrop');
+      const mobileMenuClose = document.getElementById('mobile-menu-close');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function openDrawer() {
+        if (!mobileDrawer) return;
+        mobileDrawer.classList.remove('hidden');
+        document.body.classList.add('overflow-hidden');
+        if (mobileMenuBtn) mobileMenuBtn.setAttribute('aria-expanded', 'true');
+      }
+
+      function closeDrawer() {
+        if (!mobileDrawer) return;
+        mobileDrawer.classList.add('hidden');
+        document.body.classList.remove('overflow-hidden');
+        if (mobileMenuBtn) mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', openDrawer);
+      if (mobileMenuClose) mobileMenuClose.addEventListener('click', closeDrawer);
+      if (mobileDrawerBackdrop) mobileDrawerBackdrop.addEventListener('click', closeDrawer);
+      mobileNavLinks.forEach(function (link) {
+        link.addEventListener('click', closeDrawer);
+      });
+
+      /* -------------------------------------------------------
+       * 3. INTERACTIVE APPOINTMENT BOOKING MODAL
+       * ------------------------------------------------------- */
+      const bookingModal = document.getElementById('booking-modal');
+      const bookingBackdrop = document.getElementById('booking-modal-backdrop');
+      const bookingCloseBtn = document.getElementById('booking-modal-close');
+      const bookingForm = document.getElementById('booking-form');
+      const bookingConfirmation = document.getElementById('booking-confirmation');
+      const bookingServiceSelect = document.getElementById('booking-service');
+      const formErrorBox = document.getElementById('form-error-box');
+      const bookingResetBtn = document.getElementById('booking-reset-btn');
+      const bookingDoneBtn = document.getElementById('booking-done-btn');
+
+      // Patient Type Toggle Buttons
+      const patientTypeBtns = document.querySelectorAll('.patient-type-btn');
+      const patientTypeInput = document.getElementById('patient-type-input');
+
+      patientTypeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const selected = btn.getAttribute('data-patient-type');
+          if (patientTypeInput) patientTypeInput.value = selected;
+          patientTypeBtns.forEach(function (b) {
+            const active = b === btn;
+            b.className = active
+              ? 'patient-type-btn rounded-lg py-2 text-sm font-semibold bg-white text-navy shadow-2xs transition cursor-pointer'
+              : 'patient-type-btn rounded-lg py-2 text-sm font-medium text-slate-500 hover:text-navy transition cursor-pointer';
+          });
+        });
+      });
+
+      // Preferred Time Selector Buttons
+      const prefTimeBtns = document.querySelectorAll('.pref-time-btn');
+      const prefTimeInput = document.getElementById('pref-time-input');
+
+      function selectPrefTime(timeValue) {
+        if (prefTimeInput) prefTimeInput.value = timeValue;
+        prefTimeBtns.forEach(function (b) {
+          const active = b.getAttribute('data-pref-time') === timeValue;
+          b.className = active
+            ? 'pref-time-btn rounded-xl border border-clinical bg-skytint/60 py-2.5 px-2 text-xs sm:text-sm font-semibold text-clinicalDark transition cursor-pointer'
+            : 'pref-time-btn rounded-xl border border-slate-200 bg-white py-2.5 px-2 text-xs sm:text-sm font-medium text-slate-600 hover:border-slate-300 transition cursor-pointer';
+        });
+      }
+
+      prefTimeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectPrefTime(btn.getAttribute('data-pref-time'));
+        });
+      });
+
+      function openBookingModal(serviceName) {
+        closeDrawer();
+        if (!bookingModal) return;
+
+        // Reset view to form
+        if (bookingForm) bookingForm.classList.remove('hidden');
+        if (bookingConfirmation) bookingConfirmation.classList.add('hidden');
+        if (formErrorBox) formErrorBox.classList.add('hidden');
+
+        // Pre-select matching service dropdown option
+        if (bookingServiceSelect && serviceName) {
+          let matched = false;
+          for (let i = 0; i < bookingServiceSelect.options.length; i++) {
+            if (bookingServiceSelect.options[i].value === serviceName) {
+              bookingServiceSelect.selectedIndex = i;
+              matched = true;
+              break;
+            }
+          }
+          if (!matched) bookingServiceSelect.selectedIndex = 0;
+
+          // Auto-highlight Emergency ASAP if emergency service was clicked
+          if (serviceName.indexOf('Emergency') !== -1) {
+            selectPrefTime('Emergency ASAP');
+          }
+        }
+
+        bookingModal.classList.remove('hidden');
+        document.body.classList.add('overflow-hidden');
+
+        // Focus first input smoothly on desktop
+        setTimeout(function () {
+          const nameInput = document.getElementById('booking-name');
+          if (nameInput && window.innerWidth >= 768) nameInput.focus();
+        }, 80);
+      }
+
+      function closeBookingModal() {
+        if (!bookingModal) return;
+        bookingModal.classList.add('hidden');
+        document.body.classList.remove('overflow-hidden');
+      }
+
+      // Bind all triggers with [data-open-booking]
+      document.querySelectorAll('[data-open-booking]').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const svc = trigger.getAttribute('data-open-booking') || 'General Consultation';
+          openBookingModal(svc);
+        });
+      });
+
+      if (bookingCloseBtn) bookingCloseBtn.addEventListener('click', closeBookingModal);
+      if (bookingBackdrop) bookingBackdrop.addEventListener('click', closeBookingModal);
+      if (bookingDoneBtn) bookingDoneBtn.addEventListener('click', closeBookingModal);
+
+      if (bookingResetBtn) {
+        bookingResetBtn.addEventListener('click', function () {
+          if (bookingForm) {
+            bookingForm.reset();
+            bookingForm.classList.remove('hidden');
+          }
+          if (bookingConfirmation) bookingConfirmation.classList.add('hidden');
+          if (formErrorBox) formErrorBox.classList.add('hidden');
+          selectPrefTime('Morning');
+        });
+      }
+
+      // Close modal or drawer on Escape key
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeBookingModal();
+          closeDrawer();
+        }
+      });
+
+      // Handle Booking Form Submission
+      if (bookingForm) {
+        bookingForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          try {
+            const fullName = (document.getElementById('booking-name').value || '').trim();
+            const phone = (document.getElementById('booking-phone').value || '').trim();
+            const email = (document.getElementById('booking-email').value || '').trim();
+            const patientType = patientTypeInput ? patientTypeInput.value : 'New Patient';
+            const service = bookingServiceSelect ? bookingServiceSelect.value : 'General Consultation';
+            const prefTime = prefTimeInput ? prefTimeInput.value : 'Morning';
+            const insurance = (document.getElementById('booking-insurance').value || '').trim() || 'Self-Pay / Not Specified';
+
+            // Validate required fields gracefully without alert()
+            if (!fullName || !phone || !email) {
+              if (formErrorBox) {
+                formErrorBox.textContent = 'Please complete your full name, phone number, and email address so our team can confirm your visit.';
+                formErrorBox.classList.remove('hidden');
+              }
+              return;
+            }
+
+            if (email.indexOf('@') === -1 || email.indexOf('.') === -1) {
+              if (formErrorBox) {
+                formErrorBox.textContent = 'Please enter a valid email address.';
+                formErrorBox.classList.remove('hidden');
+              }
+              return;
+            }
+
+            if (formErrorBox) formErrorBox.classList.add('hidden');
+
+            // Populate Confirmation Summary
+            document.getElementById('confirm-name').textContent = fullName;
+            document.getElementById('confirm-type').textContent = patientType;
+            document.getElementById('confirm-service').textContent = service;
+            document.getElementById('confirm-time').textContent = prefTime;
+            document.getElementById('confirm-contact').textContent = phone + ' • ' + email;
+            document.getElementById('confirm-insurance').textContent = insurance;
+
+            bookingForm.classList.add('hidden');
+            if (bookingConfirmation) bookingConfirmation.classList.remove('hidden');
+          } catch (err) {
+            console.error('Error submitting booking form:', err);
+          }
+        });
+      }
+
+      /* -------------------------------------------------------
+       * 4. COPY ADDRESS TO CLIPBOARD (iFrame-Safe execCommand)
+       * ------------------------------------------------------- */
+      const copyBtn = document.getElementById('copy-address-btn');
+      const copyLabel = document.getElementById('copy-address-label');
+      const copyIcon = document.getElementById('copy-icon');
+      const copiedIcon = document.getElementById('copied-icon');
+      const addressTextEl = document.getElementById('clinic-address-text');
+      let copyTimeout = null;
+
+      if (copyBtn && addressTextEl) {
+        copyBtn.addEventListener('click', function () {
+          try {
+            const textToCopy = addressTextEl.textContent.trim();
+            const tempInput = document.createElement('textarea');
+            tempInput.value = textToCopy;
+            tempInput.setAttribute('readonly', '');
+            tempInput.style.position = 'fixed';
+            tempInput.style.opacity = '0';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            tempInput.setSelectionRange(0, 99999);
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            if (copyLabel) copyLabel.textContent = 'Copied!';
+            if (copyIcon) copyIcon.classList.add('hidden');
+            if (copiedIcon) copiedIcon.classList.remove('hidden');
+            copyBtn.classList.add('border-emerald-300', 'bg-emerald-50', 'text-emerald-700');
+
+            clearTimeout(copyTimeout);
+            copyTimeout = setTimeout(function () {
+              if (copyLabel) copyLabel.textContent = 'Copy Address';
+              if (copyIcon) copyIcon.classList.remove('hidden');
+              if (copiedIcon) copiedIcon.classList.add('hidden');
+              copyBtn.classList.remove('border-emerald-300', 'bg-emerald-50', 'text-emerald-700');
+            }, 2500);
+          } catch (err) {
+            console.error('Clipboard copy failed:', err);
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
